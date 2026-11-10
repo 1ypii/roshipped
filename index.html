@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>roshipped</title>
+<meta name="description" content="which roblox front page games shipped an update, tracked around the clock">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="roshipped">
+<meta property="og:description" content="which roblox front page games shipped an update, tracked around the clock">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roshipped.pages.dev/">
+<meta property="og:image" content="https://roshipped.pages.dev/og-6.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://roshipped.pages.dev/og-6.png">
+<meta name="theme-color" content="#3b8eea">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="#">roshipped</a>
+  <nav class="views" id="views">
+    <a href="#" data-view="grid" class="is-on">games</a>
+    <a href="#feed" data-view="feed">feed</a>
+  </nav>
+  <span class="checked">last check <span id="stat-checked"></span></span>
+</header>
+
+<div class="page" id="list">
+  <h1>roblox front page games that shipped an update</h1>
+
+  <div class="stats">
+    <div><span>shipped today</span><b id="stat-shipped">0</b></div>
+    <div><span>shipped this week</span><b id="stat-week">0</b></div>
+    <div><span>games tracked</span><b id="stat-tracked">0</b></div>
+    <div><span>quiet for a month</span><b id="stat-cold">0</b></div>
+  </div>
+
+  <div class="filters" id="filters">
+    <div class="tabs" id="tabs">
+      <button class="tab is-on" data-from="0" data-to="">all<span class="tab-n"></span></button>
+      <button class="tab" data-from="0" data-to="1">today<span class="tab-n"></span></button>
+      <button class="tab" data-from="1" data-to="7">this week<span class="tab-n"></span></button>
+      <button class="tab" data-from="7" data-to="30">this month<span class="tab-n"></span></button>
+      <button class="tab" data-from="30" data-to="">older<span class="tab-n"></span></button>
+    </div>
+    <label class="sort">sort by
+      <select id="sort">
+        <option value="newest">newest ship</option>
+        <option value="playing">most playing</option>
+        <option value="visits">most visits</option>
+        <option value="gap">longest gap</option>
+      </select>
+    </label>
+    <input type="search" id="search" placeholder="search games or creators" autocomplete="off">
+  </div>
+
+  <div class="listbar">
+    <div class="pager"></div>
+    <span id="range"></span>
+  </div>
+
+  <div class="cards" id="cards"></div>
+  <div class="feed" id="feed-list" hidden></div>
+  <div class="spinner" id="spinner" role="status" aria-label="loading games"></div>
+  <div class="empty" id="empty" hidden>nothing here, try a wider window</div>
+
+  <div class="listbar">
+    <div class="pager"></div>
+  </div>
+</div>
+
+<div class="page" id="game" hidden></div>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="#">roshipped</a>
+    <p>tracking when roblox front page games ship an update</p>
+  </div>
+  <a href="https://github.com/1ypii/roshipped" target="_blank" rel="noopener">source</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
